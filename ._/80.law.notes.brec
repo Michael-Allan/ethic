@@ -22,11 +22,10 @@ Notes on a credible moral law
                         - this itself calls for an explanation, so surprising is its viability
                           after being expanded universally
                         | the question arises from a lack of understanding
-                            : re `understanding` see `^*\| ${same}$` @ notes.brec
+                            : re `understanding` see `^*1.+${same}$` @ notes.brec
                         | the question is a red herring
                             ∵ all that matters (at present) is the argument
-                                : re `the (argument)`
-                                  see `^*\| ${same}$` @ `where to begin\?` @ notes.brec
+                                : re `the (argument)` see `^*2.+ ${same}$` @ notes.brec
                         | the proximal explanation is the ‘further threefold coincidence’ on which
                           this plan/thesis appears to rest, that in which figure the alternative sources
                           of normativity at contention in the field of ethics
@@ -47,6 +46,10 @@ Notes on a credible moral law
                     + describe therefore the whole field, namely all known,
                       possible explanantia, both null and non-null
                         : re `all.+` see `^*:.+notepad:2026-10-18a,d : ${same}`
+                        : see notepad:2026-11-30a : rhetoric to introduce and precisely define
+                          the explanandum: what surprises and therefore warrants explanation apropos
+                          of the fitness of safehold is its coinciding not with ‘some arbitrary purpose
+                          (carrying on, as it happens), but the same [purpose] for which we were made’
                         : cf. ~/work/safehold/aetiology/text.brec
                             + likewise survey, tabulate and list all
                             + likewise describe each
