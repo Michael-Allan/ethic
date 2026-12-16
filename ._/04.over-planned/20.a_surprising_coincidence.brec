@@ -3,7 +3,8 @@ A surprising coincidence
         (1) by a truth of practical reason, absent knowledge of whether there exists
           a ground (stable ground) and, if so, what it consists in, that knowledge
           (ground knowledge) is itself a ground (the default ground)
-            : re `^*\(\d+\) (.+)`s see `^*argue\+ that, ${same}`p @ default/._/text.notes.brec
+            : re `^*\(\d+\) (.+)`s see `^*argue\+ that, ${same}`p @
+              ~/work/ethic/default/._/text.notes.brec
         (2) despite long efforts [in the past], ultimately|{in the end} {we have}|{∃ among us}
           (at present) no settled consensus on the ground question [or its likes]
             : re `the ground question` viz. `whether there exists a ground.+and.+what it consists in`p
