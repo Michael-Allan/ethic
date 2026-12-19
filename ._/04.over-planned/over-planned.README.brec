@@ -1,4 +1,4 @@
 Over-planned
 
     - the present text is over-planned
-        : re `- the (.+)` see `${same}$` @ ._/80.law.notes.brec
+        : re `- the (.+)` see `${same}$` @ ._/notes.brec
